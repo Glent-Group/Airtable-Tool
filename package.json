@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "glent": "git+https://github.com/Glent-Group/glent-code.git"
+    "glent": "git+ssh://git@github.com:Glent-Group/glent-code.git#install"
   },
   "scripts": {
     "prepare": "husky && glent link"
